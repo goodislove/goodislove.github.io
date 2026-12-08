@@ -5,15 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>航豆誌 Bean Mariner｜支援 Support</title>
 <style>
-  :root { color-scheme: light dark; --bg: #f6f0e4; --ink: #3a2e22; --muted: #7a6a58; --line: #d9ccb5; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #1f1a15; --ink: #ece2d0; --muted: #a8977f; --line: #4a3f33; } }
+  :root { color-scheme: light dark; --bg: #f6f0e4; --ink: #3a2e22; --muted: #7a6a58; --line: #d9ccb5; --card: #fbf7ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1f1a15; --ink: #ece2d0; --muted: #a8977f; --line: #4a3f33; --card: #28221c; } }
+  *, *::before, *::after { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 -apple-system, "PingFang TC", "Hiragino Sans", sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 18px 72px; }
   h1 { font-size: 1.5rem; margin: 0 0 4px; }
   h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  h3 { font-size: 1.02rem; margin: 0 0 6px; }
   .sub, nav { color: var(--muted); font-size: .9rem; }
-  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+  nav { line-height: 1.9; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 44px 0; }
   a { color: inherit; }
+  .lead { font-family: "Iowan Old Style", "New York", Georgia, "Songti TC", "Hiragino Mincho ProN", serif; font-size: 1.32rem; line-height: 1.5; margin: 22px 0 14px; }
+  .spirit p { margin: 0 0 12px; }
+  .features { margin: 26px 0 12px; display: flex; flex-direction: column; gap: 26px; }
+  .feature { padding-top: 22px; border-top: 1px solid var(--line); }
+  .feature p { margin: 0 0 14px; }
+  .feature-split { display: flex; flex-direction: column; gap: 14px; }
+  .feature-split p:last-child { margin-bottom: 0; }
+  .gallery { display: flex; gap: 14px; overflow-x: auto; max-width: 100%; padding: 2px 2px 10px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .shot { flex: 0 0 auto; width: 216px; max-width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); scroll-snap-align: start; display: block; background: var(--card); }
+  .widget { flex: 0 0 auto; height: auto; border-radius: 18px; border: 1px solid var(--line); scroll-snap-align: start; display: block; background: var(--card); }
+  .widget-wide { width: 290px; max-width: 82vw; }
+  .widget-sq { width: 138px; }
+  .widget-single { margin-top: 4px; }
+  .widget-single img { width: 320px; max-width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); display: block; background: var(--card); }
+  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .pillar { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .pillar p { margin: 0; font-size: .95rem; }
+  .support-sep { border: 0; border-top: 1px dashed var(--line); margin: 32px 0 8px; }
+  @media (min-width: 620px) {
+    .feature-split { display: grid; grid-template-columns: 1fr 216px; gap: 24px; align-items: center; }
+  }
+  @media print {
+    nav { display: none; }
+    .gallery { overflow: visible; flex-wrap: wrap; }
+    .shot { width: 160px; }
+  }
 </style>
 </head>
 <body>
@@ -23,6 +52,85 @@
 <section id="zh-Hant" lang="zh-Hant">
 <h1>航豆誌 Bean Mariner</h1>
 <p class="sub">把每一杯咖啡記成一段航程</p>
+
+<div class="spirit">
+<p class="lead">咖啡不只是數字，更是一趟走進產地的航程。</p>
+<p>大多數咖啡 App 專注於測量與參數；航豆誌在乎的是這杯咖啡從哪裡來，又在記憶裡留下了什麼。每一座產地背後都有真實的土地、海拔、產區與種植者，每天沖一杯咖啡，時間久了，就成了一趟緩緩繞行世界咖啡產地的航程。</p>
+<p>整個 App 是一張攤開在桌上的手繪航海圖——手繪海岸線、羅盤、船長日誌與蠟封，由一位在台灣自己手沖咖啡的開發者慢慢打造。它安靜、不打擾：不用帳號、沒有廣告、沒有訂閱，也不收集你的資料。</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>航海圖點亮與產地故事</h3>
+<p>記下一杯咖啡，對應的產地就會在手繪世界航海圖上點亮，涵蓋 43 個產地與 221 個產區。點開任一產地，就能細讀那片土地的產區分布、海拔、常見處理法與風味輪廓。</p>
+</div>
+<img class="shot" src="img/zh-Hant/01_map.jpg" alt="航豆誌手繪世界咖啡航海圖，已品嚐的產地會在圖上點亮" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>航海護照與蠟封</h3>
+<p>每抵達一座新產地，航海護照就會為你蓋上一枚蠟封與日期；集滿一座產地底下的所有產區，還能解鎖專屬成就。</p>
+<div class="gallery">
+<img class="shot" src="img/zh-Hant/02_passport.jpg" alt="航海護照封面與各產地集章總覽" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/zh-Hant/03_passport_page.jpg" alt="航海護照單一產地內頁，包含土地介紹、印章與境內產區紀錄" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>船長日誌</h3>
+<p>記下豆子、沖煮配方、風味感受、評分與照片，像翻閱一本屬於自己的紙本航海日誌，隨時回頭找尋曾打動你的那一支豆子。</p>
+</div>
+<img class="shot" src="img/zh-Hant/04_notes.jpg" alt="船長日誌沖煮筆記列表，呈現豆名、產地、配方與評分" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>豆櫃</h3>
+<p>每買一包豆子就放進豆櫃，記下烘焙日與剩下的克數，掛耳包也能一起放進來。依烘焙日自動計算養豆天數，標出四種狀態：「養豆中」（0–6 天）、「正好喝」（7–35 天）、「盡早喝」（36 天以上）與「快喝完」（剩 30 g 以下）；把豆子放冷凍時可以暫停計算，冷凍的天數不算進養豆天數。</p>
+<p>每沖一杯自動扣掉用掉的豆量，清單也會把最該先喝的那包排在前面——讓你知道每一包豆子什麼時候最好喝，不浪費任何一包。</p>
+</div>
+
+<div class="feature">
+<h3>手沖計時器</h3>
+<p>依配方進行分段注水引導，螢幕鎖定時也能透過鎖定畫面即時動態持續計時，雙手專心倒水不必分心解鎖。</p>
+<div class="gallery">
+<img class="shot" src="img/zh-Hant/05_brew.jpg" alt="手沖筆記與分段注水配方細節畫面" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>主畫面小工具</h3>
+<p>四款紙質風格小工具常駐主畫面：一眼掌握養豆天數與下一包該喝哪包的「豆櫃」、快速回看的「上次配方」、認識各地風土的「每日一產地」，以及讓喝過的好味道在日後重逢（例如「一年前的今天」）的「我的好杯子」。</p>
+<div class="gallery">
+<img class="widget widget-wide" src="img/common/shelf_page_light.png" alt="豆櫃主畫面小工具，顯示養豆狀態與剩餘豆量" width="290" loading="lazy" decoding="async">
+<img class="widget widget-sq" src="img/common/recipe_next_light.png" alt="上次配方主畫面小工具，快速查看粉水比與水溫" width="138" loading="lazy" decoding="async">
+<img class="widget widget-wide" src="img/common/good_medium_light.png" alt="我的好杯子主畫面小工具，重溫過去喝過的高評分紀錄" width="290" loading="lazy" decoding="async">
+<img class="widget widget-wide" src="img/common/origin_tasted_light.png" alt="每日一產地主畫面小工具，展示產地地圖、海拔與常見風味" width="290" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>分享卡</h3>
+<p>將一杯難忘的咖啡化作帶有航線與蠟封的卡片，把這杯的風味與故事輕鬆分享給朋友。</p>
+</div>
+<img class="shot" src="img/zh-Hant/06_share.jpg" alt="咖啡手札分享卡預覽，含手寫筆記、航線與蠟封" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>尊重使用者</h3>
+<p>不用帳號、沒有廣告、沒有訂閱，所有紀錄只保存在你的手機裡（可選購 iCloud 備份），完整支援 8 種語言。</p>
+</div>
+<div class="pillar">
+<h3>簡單定價</h3>
+<p>日誌、航海圖與航海護照免費使用；另有選購的一次性購買：經典包（收藏分享卡與復古護照封面）與 iCloud 備份。</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
 
 <h2>聯絡與回報</h2>
 <p>使用上的問題、翻譯錯誤或建議，請寄信到 <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>。</p>
@@ -40,6 +148,82 @@
 <h1>Bean Mariner</h1>
 <p class="sub">Log every cup of coffee as a voyage</p>
 
+<div class="spirit">
+<p class="lead">More than measurements—a voyage to where your coffee comes from.</p>
+<p>Most coffee apps focus on measuring. Bean Mariner cares about where a cup comes from, and what stays with you after you finish it. Behind every origin lies real land—elevation, growing regions, and the people who tend them. One daily cup gradually turns into a quiet voyage across the world's coffee origins.</p>
+<p>Designed like a hand-drawn nautical chart with illustrated coastlines, a compass, a captain's log, and wax seals, Bean Mariner is crafted by an independent coffee brewer in Taiwan. It stays calm and unobtrusive: no account, no ads, no subscription, and no data collection.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>Nautical Chart &amp; Origin Stories</h3>
+<p>Log a cup and its origin lights up on a hand-drawn map spanning 43 origins and 221 regions. Tap any origin to read about the land—its regions, elevation, processing methods, and typical flavors.</p>
+</div>
+<img class="shot" src="img/en/01_map.jpg" alt="Hand-drawn world coffee chart lighting up tasted origins" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Voyage Passport &amp; Wax Seals</h3>
+<p>Each new origin earns a wax seal in your Voyage Passport, and tasting every region within an origin unlocks a milestone.</p>
+<div class="gallery">
+<img class="shot" src="img/en/02_passport.jpg" alt="Voyage Passport cover and collection of coffee origins" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/en/03_passport_page.jpg" alt="Origin page inside the Voyage Passport with story, stamp, and regions" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Captain's Log</h3>
+<p>Record beans, recipes, tasting notes, ratings, and photos in a calm, journal-like log you can revisit whenever you brew again.</p>
+</div>
+<img class="shot" src="img/en/04_notes.jpg" alt="Captain's Log tasting notes list with beans, recipes, and ratings" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Bean Stash</h3>
+<p>Add each new bag of coffee to your Bean Stash with its roast date and remaining grams—drip bags work too. It automatically counts resting days from the roast date and marks four states: Resting (0–6 days), Ready to brew (7–35 days), Enjoy soon (36+ days), and Running low (30 g or less). When you freeze beans, you can pause the counter so frozen days are not counted as resting days.</p>
+<p>Every brew automatically deducts the coffee you used, and the list sorts the bag you should drink first to the top—so you know when each bag tastes its best and nothing goes to waste.</p>
+</div>
+
+<div class="feature">
+<h3>Pour-Over Timer</h3>
+<p>Follow guided pouring stages while Live Activities keep the timer running right on your Lock Screen, so your hands stay on the kettle.</p>
+<div class="gallery">
+<img class="shot" src="img/en/05_brew.jpg" alt="Brew log detail with segmented pour-over recipe" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>Home Screen Widgets</h3>
+<p>Keep coffee close at a glance with four widgets: Bean Stash (resting days and which bag to brew next), Last Recipe, Daily Origin, and My Favorite Cups—which brings memorable cups back later, such as "one year ago today."</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="Daily Origin Home Screen widget showing Ethiopia on a hand-drawn map with typical flavors and altitude" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Share Cards</h3>
+<p>Turn a memorable cup into a parchment-style card complete with tasting notes, route sketch, and wax seal, ready to share.</p>
+</div>
+<img class="shot" src="img/en/06_share.jpg" alt="Shareable parchment coffee card with tasting notes and wax seal" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>Built with Respect</h3>
+<p>No account, no ads, no subscriptions. Your data stays on your iPhone (with optional iCloud Backup), available in 8 languages.</p>
+</div>
+<div class="pillar">
+<h3>Simple Pricing</h3>
+<p>The log, chart, and Voyage Passport are free. Optional one-time purchases are available for the Classic Pack (collectible share cards and vintage passport covers) and iCloud Backup.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
+
 <h2>Contact &amp; feedback</h2>
 <p>For questions, translation errors, or suggestions, email <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>.</p>
 <p>To report a translation issue, you can also use Settings → Report a Translation Issue in the app; your language and app version are filled in automatically.</p>
@@ -55,6 +239,82 @@
 <section id="ja" lang="ja">
 <h1>Bean Mariner</h1>
 <p class="sub">一杯のコーヒーを、ひとつの航海として記録する</p>
+
+<div class="spirit">
+<p class="lead">測るだけでなく、一杯のコーヒーが旅してきた土地をたどる。</p>
+<p>多くのコーヒーアプリは「測ること」に重きを置きます。Bean Mariner が大切にしているのは、そのコーヒーがどこから来て、心に何を残したかということ。どの産地にも標高や地域、そこに暮らす人々の営みがあり、毎日のひと杯がいつしか世界のコーヒー産地をめぐる穏やかな航海になります。</p>
+<p>手描きの海岸線や羅針盤、船長の日誌、シーリングワックスまで、アプリ全体を一枚の海図のように仕立てました。台湾で日々ハンドドリップを楽しむひとりの開発者がつくっています。アカウント不要、広告なし、サブスクリプションなし、データ収集なし——静かに寄り添うアプリです。</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>海図を灯す・産地の物語</h3>
+<p>一杯を記録すると、手描きの世界海図にその産地が灯ります。収録するのは 43 の産地と 221 の地域。気になる産地をタップすれば、地域ごとの特徴や標高、精製方法、代表的な風味をじっくり読めます。</p>
+</div>
+<img class="shot" src="img/ja/01_map.jpg" alt="記録した産地が灯る手描きのコーヒー世界海図" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>航海パスポートとシーリングワックス</h3>
+<p>新しい産地に到着するたび、航海パスポートにシーリングワックスが押されます。産地内の地域をすべて巡ると実績が解放されます。</p>
+<div class="gallery">
+<img class="shot" src="img/ja/02_passport.jpg" alt="航海パスポートの表紙と産地コレクション一覧" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/ja/03_passport_page.jpg" alt="土地の物語とスタンプ、地域一覧が載った航海パスポートのページ" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>船長の日誌（ノート）</h3>
+<p>豆の情報、レシピ、風味の印象、評価、写真を、航海日誌をつけるように書き留めておけます。</p>
+</div>
+<img class="shot" src="img/ja/04_notes.jpg" alt="豆やレシピ、評価が並ぶ船長の日誌一覧" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>豆ストック</h3>
+<p>新しく買った豆を焙煎日と残りのグラム数とともに豆ストックへ登録でき、ドリップバッグも入れられます。焙煎日からエイジング日数を自動で数え、「エイジング中」（0–6 日）、「飲みごろ」（7–35 日）、「お早めに」（36 日以上）、「残りわずか」（残り 30 g 以下）の 4 つの状態を表示します。豆を冷凍するときはカウントを一時停止でき、冷凍していた日数はエイジング日数に数えません。</p>
+<p>一杯淹れるたびに使った豆の量が自動で差し引かれ、優先して飲みたい袋が上に並びます。それぞれの豆がいちばんおいしい時期が分かり、一袋も無駄にせずに楽しめます。</p>
+</div>
+
+<div class="feature">
+<h3>ハンドドリップタイマー</h3>
+<p>蒸らしから注湯まで段階ごとのガイドに対応。ライブアクティビティにより、ロック画面のまま計測を続けられます。</p>
+<div class="gallery">
+<img class="shot" src="img/ja/05_brew.jpg" alt="段階ごとの注湯レシピを記録した抽出詳細画面" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>ホーム画面ウィジェット</h3>
+<p>エイジング日数や次に飲む豆がひと目でわかる「豆ストック」、直前の「前回のレシピ」、毎日ひとつの産地に出会える「毎日の産地」、そして「一年前の今日」のように思い出の一杯が再び現れる「お気に入りの一杯」の 4 種類を備えています。</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="毎日の産地ウィジェットの表示例（英語版：エチオピアの地図と風味・標高）" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>シェアカード</h3>
+<p>印象に残った一杯を、航路やシーリングワックスをあしらった一枚のカードにして共有できます。</p>
+</div>
+<img class="shot" src="img/ja/06_share.jpg" alt="航路とシーリングワックス入りのコーヒーシェアカード画面" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>静かで誠実な設計</h3>
+<p>アカウント不要、広告なし、サブスクリプションなし。記録はお使いの iPhone のみに保存され（任意で iCloud バックアップに対応）、8 言語で利用できます。</p>
+</div>
+<div class="pillar">
+<h3>シンプルな価格</h3>
+<p>日誌、海図、航海パスポートは無料。オプションの買い切りとして、クラシックパック（コレクション用シェアカードとヴィンテージ風パスポート表紙）と iCloud バックアップをご用意しています。</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
 
 <h2>お問い合わせ・フィードバック</h2>
 <p>ご質問、翻訳の誤り、ご提案などは、<a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a> までメールでお送りください。</p>
@@ -72,6 +332,82 @@
 <h1>Bean Mariner</h1>
 <p class="sub">커피 한 잔마다 하나의 항해로 기록하세요</p>
 
+<div class="spirit">
+<p class="lead">수치를 재는 기록을 넘어, 커피가 온 땅으로 떠나는 항해.</p>
+<p>많은 커피 앱은 추출을 측정하는 데 집중합니다. Bean Mariner는 그 커피가 어디에서 왔는지, 그리고 한 잔 뒤에 무엇이 남는지를 소중히 여깁니다. 모든 산지에는 실제의 땅과 고도, 지역, 그곳의 사람들이 있습니다. 매일 마시는 한 잔이 모여 어느새 세계 커피 산지를 도는 고요한 항해가 됩니다.</p>
+<p>손으로 그린 해안선과 나침반, 선장의 항해 일지, 밀랍 봉인까지 앱 전체를 한 장의 해도처럼 담았습니다. 대만에서 직접 커피를 내리는 1인 개발자가 정성껏 만들었습니다. 계정 가입도, 광고도, 구독도, 데이터 수집도 없이 조용히 곁을 지킵니다.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>해도 밝히기와 산지 이야기</h3>
+<p>한 잔을 기록하면 손으로 그린 세계 해도 위에 해당 산지가 밝아집니다. 43개 산지와 221개 지역을 담았으며, 산지를 탭하면 세부 지역, 고도, 가공 방식, 대표 향미 이야기를 읽을 수 있습니다.</p>
+</div>
+<img class="shot" src="img/ko/01_map.jpg" alt="기록한 산지가 밝아지는 손그림 세계 커피 해도" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>항해 패스포트와 밀랍 봉인</h3>
+<p>새로운 산지에 도착할 때마다 항해 패스포트에 밀랍 봉인이 찍히고, 한 산지의 모든 지역을 채우면 업적이 열립니다.</p>
+<div class="gallery">
+<img class="shot" src="img/ko/02_passport.jpg" alt="항해 패스포트 표지와 산지별 수집 현황" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/ko/03_passport_page.jpg" alt="산지 이야기, 도장, 세부 지역이 담긴 항해 패스포트 내 페이지" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>선장의 일지(노트)</h3>
+<p>원두, 레시피, 향미, 평점, 사진을 항해 일지처럼 차곡차곡 남기고 언제든 다시 꺼내 볼 수 있습니다.</p>
+</div>
+<img class="shot" src="img/ko/04_notes.jpg" alt="원두, 레시피, 평점이 정리된 선장의 일지 목록" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>원두 보관함</h3>
+<p>새로 산 원두를 로스팅 날짜와 남은 그램 수와 함께 원두 보관함에 넣어 둘 수 있으며, 드립백도 함께 보관할 수 있습니다. 로스팅 날짜를 기준으로 숙성 일수를 자동으로 계산해 ‘숙성 중’(0–6일), ‘마시기 좋아요’(7–35일), ‘곧 마셔 주세요’(36일 이상), ‘얼마 남지 않았어요’(30 g 이하)의 네 가지 상태로 표시합니다. 원두를 냉동 보관할 때는 계산을 일시 정지할 수 있으며, 냉동한 기간은 숙성 일수에 포함되지 않습니다.</p>
+<p>한 잔을 추출할 때마다 사용한 원두량이 자동으로 차감되고, 가장 먼저 마셔야 할 원두가 목록 맨 위에 정렬됩니다. 각 원두가 언제 가장 맛있는지 알 수 있어 한 봉지도 아깝게 남기지 않게 됩니다.</p>
+</div>
+
+<div class="feature">
+<h3>핸드드립 타이머</h3>
+<p>단계별 물 붓기 안내를 따라 추출하며, 실시간 현황을 통해 잠금 화면에서도 끊김 없이 시간을 확인할 수 있습니다.</p>
+<div class="gallery">
+<img class="shot" src="img/ko/05_brew.jpg" alt="단계별 물 붓기 레시피가 담긴 추출 상세 화면" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>홈 화면 위젯</h3>
+<p>숙성 일수와 다음에 마실 원두를 보여 주는 ‘원두 보관함’, ‘지난 레시피’, 매일 하나의 산지를 소개하는 ‘오늘의 산지’, 그리고 “1년 전 오늘”처럼 좋았던 한 잔을 다시 떠올려 주는 ‘내가 좋아한 한 잔’까지 네 가지 위젯을 지원합니다.</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="오늘의 산지 홈 화면 위젯 예시(영문판: 에티오피아 지도와 대표 향미 및 고도)" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>공유 카드</h3>
+<p>기억에 남은 한 잔을 항로와 밀랍 봉인이 담긴 카드로 만들어 나눌 수 있습니다.</p>
+</div>
+<img class="shot" src="img/ko/06_share.jpg" alt="항로와 밀랍 봉인이 담긴 커피 공유 카드 미리보기" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>사용자를 존중하는 방식</h3>
+<p>계정, 광고, 구독이 없으며 모든 기록은 사용자의 기기에만 저장됩니다(선택 사항으로 iCloud 백업 지원). 총 8개 언어로 이용할 수 있습니다.</p>
+</div>
+<div class="pillar">
+<h3>단순한 가격</h3>
+<p>일지, 해도, 항해 패스포트는 무료입니다. 원할 때만 클래식 팩(소장용 공유 카드와 빈티지 패스포트 표지)과 iCloud 백업을 일회성으로 구매할 수 있습니다.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
+
 <h2>문의 및 피드백</h2>
 <p>질문, 번역 오류 또는 제안 사항이 있으시면 <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>으로 이메일을 보내 주세요.</p>
 <p>번역 오류를 신고할 때는 앱 내 설정 → 번역 오류 신고를 이용할 수도 있으며, 언어와 앱 버전이 자동으로 입력됩니다.</p>
@@ -87,6 +423,82 @@
 <section id="es" lang="es">
 <h1>Bean Mariner</h1>
 <p class="sub">Registra cada taza de café como una travesía</p>
+
+<div class="spirit">
+<p class="lead">Más que medir una extracción: seguir el viaje desde el origen hasta tu taza.</p>
+<p>La mayoría de las apps de café se centran en medir. A Bean Mariner le importa de dónde viene el café y qué deja en tu memoria. Detrás de cada origen hay una tierra real: altitud, regiones y quienes la cultivan. Una taza cada día se convierte poco a poco en una travesía serena por los orígenes cafeteros del mundo.</p>
+<p>Todo en la app está concebido como una carta náutica dibujada a mano, con costas ilustradas, brújula, cuaderno de bitácora y sellos de lacre. Está creada por una persona en Taiwán que prepara su propio café cada día. Es tranquila y discreta: sin cuentas, sin anuncios, sin suscripciones y sin recopilación de datos.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>Carta náutica e historias de origen</h3>
+<p>Registra una taza y su origen se ilumina en un mapa dibujado a mano que reúne 43 orígenes y 221 regiones. Toca cualquier origen para descubrir su tierra: regiones, altitud, procesos y notas de sabor habituales.</p>
+</div>
+<img class="shot" src="img/es/01_map.jpg" alt="Carta náutica dibujada a mano que ilumina los orígenes cafeteros probados" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Pasaporte náutico y sellos de lacre</h3>
+<p>Cada nuevo origen estampa un sello de lacre en tu Pasaporte náutico. Completar todas las regiones de un origen desbloquea un logro.</p>
+<div class="gallery">
+<img class="shot" src="img/es/02_passport.jpg" alt="Portada del Pasaporte náutico y colección de orígenes" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/es/03_passport_page.jpg" alt="Página de un origen en el Pasaporte náutico con historia, sello y regiones" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Cuaderno de bitácora</h3>
+<p>Guarda granos, recetas, notas de cata, puntuaciones y fotos como en un auténtico diario de navegación.</p>
+</div>
+<img class="shot" src="img/es/04_notes.jpg" alt="Lista de notas del cuaderno de bitácora con cafés, recetas y puntuaciones" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Mis cafés</h3>
+<p>Añade cada bolsa nueva a Mis cafés con su fecha de tueste y los gramos restantes; también puedes añadir bolsitas de café drip. Calcula automáticamente los días de reposo desde el tueste y muestra cuatro estados: «En reposo» (0–6 días), «Listo para preparar» (7–35 días), «Disfrútalo pronto» (36 días o más) y «Queda poco» (30 g o menos). Si congelas los granos, puedes pausar el conteo para que los días en el congelador no se sumen al reposo.</p>
+<p>Con cada preparación se descuenta automáticamente el café usado y la lista coloca primero la bolsa que conviene tomar antes, para que sepas cuándo está en su mejor momento cada café y no desperdicies ninguna bolsa.</p>
+</div>
+
+<div class="feature">
+<h3>Temporizador de vertido</h3>
+<p>Sigue cada vertido paso a paso mientras las Actividades en directo mantienen el temporizador visible en la pantalla bloqueada.</p>
+<div class="gallery">
+<img class="shot" src="img/es/05_brew.jpg" alt="Detalle de receta con vertidos por etapas" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>Widgets para la pantalla de inicio</h3>
+<p>Cuatro widgets siempre a mano: Mis cafés (días de reposo y qué bolsa preparar después), Última receta, Origen del día y Mis mejores tazas, que te vuelve a mostrar una taza memorable más adelante, como «hace un año hoy».</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="Widget Origen del día en la pantalla de inicio mostrando Etiopía, notas de sabor y altitud" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Tarjetas para compartir</h3>
+<p>Convierte una taza en una tarjeta con notas de cata, ruta y sello de lacre lista para compartir.</p>
+</div>
+<img class="shot" src="img/es/06_share.jpg" alt="Tarjeta de café estilo pergamino lista para compartir con ruta y sello de lacre" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>Respeto y calma</h3>
+<p>Sin cuenta, sin anuncios ni suscripciones. Tus datos permanecen en tu iPhone (con Copia de seguridad en iCloud opcional), en 8 idiomas.</p>
+</div>
+<div class="pillar">
+<h3>Precios claros</h3>
+<p>El diario, el mapa y el Pasaporte náutico son gratuitos. Como compras únicas opcionales tienes la Edición Clásica (tarjetas coleccionables y cubiertas vintage para el pasaporte) y la Copia de seguridad en iCloud.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
 
 <h2>Contacto y comentarios</h2>
 <p>Para preguntas, errores de traducción o sugerencias, escribe a <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>.</p>
@@ -104,6 +516,82 @@
 <h1>Bean Mariner</h1>
 <p class="sub">Registre cada xícara de café como uma viagem</p>
 
+<div class="spirit">
+<p class="lead">Mais do que medir cada extração: acompanhar a viagem de onde o café vem.</p>
+<p>A maioria dos apps de café foca em medir. O Bean Mariner se importa com a origem do café e com o que fica na memória depois da xícara. Cada origem leva a uma terra real — altitude, regiões e as pessoas que cultivam o grão. Uma xícara por dia se transforma, aos poucos, em uma viagem serena pelas origens cafeeiras do mundo.</p>
+<p>O app inteiro foi pensado como uma carta náutica desenhada à mão, com litorais ilustrados, bússola, diário de bordo e selos de cera, feito por alguém em Taiwan que prepara o próprio café todos os dias. É silencioso e respeitoso: sem conta, sem anúncios, sem assinatura e sem coleta de dados.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>Carta náutica e histórias de cada origem</h3>
+<p>Ao registrar uma xícara, a origem se ilumina em um mapa desenhado à mão com 43 origens e 221 regiões. Toque em qualquer origem para ler sobre aquela terra: regiões, altitude, métodos de processamento e notas sensoriais típicas.</p>
+</div>
+<img class="shot" src="img/pt-BR/01_map.jpg" alt="Carta náutica desenhada à mão iluminando as origens de café já provadas" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Passaporte de Viagem e selos de cera</h3>
+<p>Cada nova origem carimba um selo de cera no seu Passaporte de Viagem, e completar todas as regiões de uma origem desbloqueia uma conquista.</p>
+<div class="gallery">
+<img class="shot" src="img/pt-BR/02_passport.jpg" alt="Capa do Passaporte de Viagem e coleção de origens" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/pt-BR/03_passport_page.jpg" alt="Página de origem no Passaporte de Viagem com história, carimbo e regiões" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Diário de bordo</h3>
+<p>Registre grãos, receitas, notas de sabor, avaliações e fotos, como páginas de um diário de viagem.</p>
+</div>
+<img class="shot" src="img/pt-BR/04_notes.jpg" alt="Lista do diário de bordo com cafés, receitas e avaliações" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Despensa de grãos</h3>
+<p>Adicione cada pacote novo à Despensa de grãos com a data de torra e os gramas restantes — sachês de drip coffee também podem ser guardados. O app calcula automaticamente os dias de descanso a partir da torra e indica quatro estados: «Em descanso» (0–6 dias), «Pronto para preparar» (7–35 dias), «Aproveite em breve» (36 dias ou mais) e «Quase acabando» (30 g ou menos). Ao congelar o café, você pode pausar a contagem para que os dias no congelador não entrem no tempo de descanso.</p>
+<p>A cada preparo, a quantidade usada é descontada automaticamente e a lista coloca no topo o pacote que deve ser consumido primeiro — para você saber quando cada café está no melhor ponto e não desperdiçar nenhum pacote.</p>
+</div>
+
+<div class="feature">
+<h3>Cronômetro de preparo</h3>
+<p>Acompanhe despejos em etapas guiadas enquanto as Atividades ao Vivo mantêm o tempo rodando na Tela Bloqueada.</p>
+<div class="gallery">
+<img class="shot" src="img/pt-BR/05_brew.jpg" alt="Detalhes do preparo com despejos em etapas" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>Widgets na Tela de Início</h3>
+<p>Quatro widgets para o dia a dia: Despensa de grãos (dias de descanso e qual pacote preparar em seguida), Última receita, Origem do dia e Minhas melhores xícaras, que traz de volta xícaras marcantes em momentos futuros — como «há um ano hoje».</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="Widget Origem do dia na Tela de Início exibindo a Etiópia com mapa, notas sensoriais e altitude" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Cartões para compartilhar</h3>
+<p>Transforme uma xícara em um cartão ilustrado com anotações, rota e selo de cera para compartilhar com amigos.</p>
+</div>
+<img class="shot" src="img/pt-BR/06_share.jpg" alt="Cartão de café estilo pergaminho com rota e selo de cera para compartilhar" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>Respeito ao usuário</h3>
+<p>Sem conta, sem anúncios e sem assinaturas. Seus registros ficam apenas no seu iPhone (com Backup do iCloud opcional), disponível em 8 idiomas.</p>
+</div>
+<div class="pillar">
+<h3>Preço transparente</h3>
+<p>Diário, mapa e Passaporte de Viagem são gratuitos. Há compras únicas opcionais: Pacote Clássico (cartões colecionáveis e capas vintage para o passaporte) e Backup do iCloud.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
+
 <h2>Contato e feedback</h2>
 <p>Para dúvidas, erros de tradução ou sugestões, envie um e-mail para <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>.</p>
 <p>Para relatar um erro de tradução, você também pode usar Ajustes → Relatar erro de tradução no app; seu idioma e a versão do app são preenchidos automaticamente.</p>
@@ -120,6 +608,82 @@
 <h1>Bean Mariner</h1>
 <p class="sub">Halte jede Tasse Kaffee wie eine Reise fest</p>
 
+<div class="spirit">
+<p class="lead">Mehr als Messwerte – eine Reise zu den Orten, aus denen dein Kaffee stammt.</p>
+<p>Die meisten Kaffee-Apps konzentrieren sich aufs Messen. Bean Mariner fragt danach, woher dein Kaffee kommt und was in Erinnerung bleibt. Hinter jeder Herkunft stehen echte Anbaugebiete: Höhenlage, Regionen und die Menschen vor Ort. Aus einer täglichen Tasse wird nach und nach eine ruhige Reise durch die Kaffeeherkünfte der Welt.</p>
+<p>Die gesamte App ist wie eine handgezeichnete Seekarte gestaltet – mit gezeichneten Küstenlinien, Kompass, Logbuch und Wachssiegeln, entworfen von einem unabhängigen Kaffeetrinker in Taiwan. Ruhig und unaufdringlich: kein Konto, keine Werbung, kein Abo, keine Datenerhebung.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>Seekarte und Geschichten der Herkünfte</h3>
+<p>Mit jeder festgehaltenen Tasse leuchtet ihre Herkunft auf der handgezeichneten Weltkarte auf – insgesamt 43 Herkünfte und 221 Anbauregionen. Ein Tipp auf eine Herkunft öffnet ihre Geschichte: Regionen, Höhenlage, Aufbereitung und typische Aromen.</p>
+</div>
+<img class="shot" src="img/de/01_map.jpg" alt="Handgezeichnete Kaffee-Seekarte mit hervorgehobenen Herkünften" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Reisepass und Wachssiegel</h3>
+<p>Jede neue Herkunft hinterlässt ein Wachssiegel in deinem Reisepass. Wer alle Regionen einer Herkunft probiert hat, schaltet eine Auszeichnung frei.</p>
+<div class="gallery">
+<img class="shot" src="img/de/02_passport.jpg" alt="Reisepass-Umschlag und Übersicht der besuchten Kaffeeherkünfte" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/de/03_passport_page.jpg" alt="Herkunftsseite im Reisepass mit Beschreibung, Stempel und Regionen" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Logbuch</h3>
+<p>Halte Bohnen, Brührezepte, Aromen, Bewertungen und Fotos fest – wie Einträge in einem persönlichen Schiffstagebuch.</p>
+</div>
+<img class="shot" src="img/de/04_notes.jpg" alt="Logbuch-Übersicht mit Bohnen, Rezepten und Bewertungen" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Bohnenregal</h3>
+<p>Lege jede neue Packung mit Röstdatum und Restmenge in Gramm ins Bohnenregal – auch Drip-Bags finden dort Platz. Ab dem Röstdatum werden die Ruhetage automatisch gezählt und in vier Zuständen markiert: „Ruhephase“ (0–6 Tage), „Bereit zum Brühen“ (7–35 Tage), „Bald genießen“ (ab 36 Tagen) und „Fast aufgebraucht“ (30 g oder weniger). Wenn du Bohnen einfrierst, kannst du die Zählung pausieren, sodass die Tage im Gefrierfach nicht als Ruhetage mitgezählt werden.</p>
+<p>Bei jedem Aufguss wird die verbrauchte Menge automatisch abgezogen, und die Liste sortiert die Packung nach oben, die als Nächstes getrunken werden sollte – damit du weißt, wann jede Packung am besten schmeckt, und nichts verschwendet wird.</p>
+</div>
+
+<div class="feature">
+<h3>Aufguss-Timer</h3>
+<p>Lass dich Schritt für Schritt durch jeden Aufguss führen; dank Live-Aktivitäten läuft der Timer auf dem Sperrbildschirm einfach weiter.</p>
+<div class="gallery">
+<img class="shot" src="img/de/05_brew.jpg" alt="Brühdetail mit schrittweisem Aufgussrezept" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>Home-Bildschirm-Widgets</h3>
+<p>Vier Widgets auf einen Blick: Bohnenregal (Ruhetage und welche Packung als Nächstes ansteht), Letztes Rezept, Herkunft des Tages sowie Meine Lieblingskaffees, das gelungene Tassen später wieder hervorholt – etwa „Heute vor einem Jahr“.</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="Home-Bildschirm-Widget Herkunft des Tages mit Äthiopien, typischen Aromen und Höhenlage" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Teilkarten</h3>
+<p>Verwandle eine besondere Tasse in eine gestaltete Karte mit Notizen, Reiseroute und Wachssiegel zum Teilen.</p>
+</div>
+<img class="shot" src="img/de/06_share.jpg" alt="Kaffee-Teilkarte im Pergamentstil mit Route und Wachssiegel" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>Ruhig und respektvoll</h3>
+<p>Kein Konto, keine Werbung, kein Abo. Deine Einträge bleiben auf deinem iPhone (mit optionalem iCloud-Backup), verfügbar in 8 Sprachen.</p>
+</div>
+<div class="pillar">
+<h3>Einfache Einmalkäufe</h3>
+<p>Logbuch, Seekarte und Reisepass sind kostenlos. Optional als Einmalkauf erhältlich: das Klassik-Paket (Sammler-Teilkarten und klassische Reisepass-Einbände) sowie das iCloud-Backup.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
+
 <h2>Kontakt &amp; Feedback</h2>
 <p>Bei Fragen, Übersetzungsfehlern oder Vorschlägen schreib uns an <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>.</p>
 <p>Um einen Übersetzungsfehler zu melden, kannst du in der App auch Einstellungen → Übersetzungsfehler melden nutzen; deine Sprache und die App-Version werden automatisch ausgefüllt.</p>
@@ -135,6 +699,82 @@
 <section id="fr" lang="fr">
 <h1>Bean Mariner</h1>
 <p class="sub">Consignez chaque tasse de café comme un voyage</p>
+
+<div class="spirit">
+<p class="lead">Plus qu'une mesure : un voyage vers les terres d'où vient votre café.</p>
+<p>La plupart des applications de café cherchent à tout mesurer. Bean Mariner s'attache à l'origine de chaque tasse et à ce qu'elle laisse derrière elle. Derrière chaque origine se trouve une terre bien réelle : altitude, régions et celles et ceux qui cultivent le café. Une tasse par jour dessine peu à peu un voyage paisible à travers les origines caféières du monde.</p>
+<p>Pensée comme une carte marine dessinée à la main — côtes illustrées, boussole, journal de bord et sceaux de cire — l'application est façonnée par un amateur de café à Taïwan. Silencieuse et discrète : sans compte, sans publicité, sans abonnement et sans collecte de données.</p>
+</div>
+
+<div class="features">
+<div class="feature feature-split">
+<div>
+<h3>Carte marine et récits d'origine</h3>
+<p>Consignez une tasse et son origine s'illumine sur une carte dessinée à la main réunissant 43 origines et 221 régions. Touchez n'importe quelle origine pour découvrir sa terre : régions, altitude, procédés et arômes typiques.</p>
+</div>
+<img class="shot" src="img/fr/01_map.jpg" alt="Carte marine dessinée à la main illuminant les origines de café dégustées" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Passeport maritime et sceaux de cire</h3>
+<p>Chaque nouvelle origine appose un sceau de cire dans votre Passeport maritime ; explorer toutes les régions d'une même origine débloque une distinction.</p>
+<div class="gallery">
+<img class="shot" src="img/fr/02_passport.jpg" alt="Couverture du Passeport maritime et collection des origines" width="216" height="468" loading="lazy" decoding="async">
+<img class="shot" src="img/fr/03_passport_page.jpg" alt="Page d'origine du Passeport maritime avec récit, tampon et régions" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Journal de bord</h3>
+<p>Notez grains, recettes, notes de dégustation, appréciations et photos au fil des jours, comme dans un carnet de voyage.</p>
+</div>
+<img class="shot" src="img/fr/04_notes.jpg" alt="Liste du journal de bord présentant cafés, recettes et notes" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="feature">
+<h3>Mes cafés</h3>
+<p>Ajoutez chaque nouveau sachet dans Mes cafés avec sa date de torréfaction et les grammes restants — les sachets de café drip y ont aussi leur place. L'application calcule automatiquement les jours de repos depuis la torréfaction et affiche quatre états : « En repos » (0–6 jours), « Prêt à préparer » (7–35 jours), « À savourer bientôt » (36 jours et plus) et « Presque terminé » (30 g ou moins). Si vous congelez vos grains, vous pouvez mettre le compteur en pause afin que les jours au congélateur ne soient pas comptés dans le repos.</p>
+<p>Chaque préparation déduit automatiquement la quantité utilisée, et la liste place en tête le sachet à boire en priorité — pour savoir quand chaque café est à son meilleur et ne gaspiller aucun sachet.</p>
+</div>
+
+<div class="feature">
+<h3>Minuteur d'extraction</h3>
+<p>Suivez chaque versement étape par étape tandis que les Activités en direct poursuivent le décompte sur l'écran verrouillé.</p>
+<div class="gallery">
+<img class="shot" src="img/fr/05_brew.jpg" alt="Détail de recette avec étapes de versement" width="216" height="468" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature">
+<h3>Widgets sur l'écran d'accueil</h3>
+<p>Quatre widgets en un coup d'œil : Mes cafés (jours de repos et prochain sachet à préparer), Dernière recette, Origine du jour et Mes tasses préférées, qui fait réapparaître plus tard une tasse mémorable — par exemple « il y a un an jour pour jour ».</p>
+<div class="widget-single">
+<img src="img/common/english_light.png" alt="Widget Origine du jour sur l'écran d'accueil présentant l'Éthiopie, ses arômes et son altitude" width="320" loading="lazy" decoding="async">
+</div>
+</div>
+
+<div class="feature feature-split">
+<div>
+<h3>Cartes à partager</h3>
+<p>Transformez une tasse en une carte illustrée avec notes, tracé et sceau de cire, prête à être partagée.</p>
+</div>
+<img class="shot" src="img/fr/06_share.jpg" alt="Carte de café style parchemin prête à partager avec tracé et sceau de cire" width="216" height="468" loading="lazy" decoding="async">
+</div>
+
+<div class="pillars">
+<div class="pillar">
+<h3>Conçue avec respect</h3>
+<p>Sans compte, sans publicité ni abonnement. Vos notes restent sur votre iPhone (avec Sauvegarde iCloud en option), en 8 langues.</p>
+</div>
+<div class="pillar">
+<h3>Tarification simple</h3>
+<p>Le journal, la carte et le Passeport maritime sont gratuits. Des achats uniques optionnels sont proposés : le Pack Classique (cartes à partager de collection et couvertures vintage pour le passeport) et la Sauvegarde iCloud.</p>
+</div>
+</div>
+</div>
+
+<hr class="support-sep">
 
 <h2>Contact et commentaires</h2>
 <p>Pour toute question, erreur de traduction ou suggestion, écrivez à <a href="mailto:goodislove.app@gmail.com">goodislove.app@gmail.com</a>.</p>
